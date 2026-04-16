@@ -1,0 +1,26 @@
+[
+    {
+        "type": "component",
+        "name": "ss-basic",
+        "title": "basic",
+        "entry": "/ss-basic/plugin.html"
+    },
+    {
+        "type": "component",
+        "name": "ss-leaflet",
+        "title": "leaflet",
+        "entry": "/ss-leaflet/plugin.html"
+    },
+    {
+        "type": "component",
+        "name": "ss-cesium-v2",
+        "title": "cesium",
+        "entry": "/ss-cesium-v2/plugin.html"
+    },
+    {
+        "type": "component",
+        "name": "ss-biz-yingji",
+        "title": "ss-biz-yingji",
+        "entry": "/ss-biz-yingji/plugin.html"
+    }
+]

@@ -1,0 +1,43 @@
+{
+  "name": "ss-biz-yingji",
+  "version": "2.3.1",
+  "private": true,
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development vue-cli-service serve",
+    "dev-local": "cross-env NODE_ENV=dev-local concurrently \"cd ./node_modules/@ssdesk/ss-dev/dev-service && node app.js --port=8321 --qiankun=../../../../qiankun-dev.json\" \"vue-cli-service serve\"",
+    "serve": "vue-cli-service serve",
+    "build": "node --openssl-legacy-provider ./node_modules/@vue/cli-service/bin/vue-cli-service.js build"
+  },
+  "dependencies": {
+    "vue": "2",
+    "vue-amap": "^0.5.10"
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-nullish-coalescing-operator": "^7.18.6",
+    "@babel/plugin-transform-optional-chaining": "^7.27.1",
+    "@babel/preset-env": "^7.16.11",
+    "@open-wc/webpack-import-meta-loader": "^0.4.7",
+    "@ssdesk/ss-base": "^1.0.10",
+    "@ssdesk/ss-dev": "^1.0.11",
+    "@vue/cli-plugin-babel": "3",
+    "@vue/cli-plugin-eslint": "3",
+    "@vue/cli-service": "3",
+    "@vue/eslint-config-standard": "4",
+    "@vue/runtime-dom": "3",
+    "babel-eslint": "^7.2.3",
+    "babel-plugin-transform-import-meta": "^2.3.3",
+    "compression": "^1.7.4",
+    "compression-webpack-plugin": "^3.0.0",
+    "copy-webpack-plugin": "^5.1.2",
+    "eslint": "^5.16.0",
+    "eslint-plugin-vue": "^5.0.0",
+    "lint-staged": "^8.1.5",
+    "raw-loader": "^4.0.2",
+    "regenerator-runtime": "^0.13.9",
+    "sass": "1.32.6",
+    "sass-loader": "^7.1.0",
+    "sass-resources-loader": "2",
+    "vue": "^2.7.15",
+    "vue-template-compiler": "^2.7.15"
+  }
+}

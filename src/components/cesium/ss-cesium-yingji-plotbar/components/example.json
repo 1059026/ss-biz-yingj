@@ -1,0 +1,463 @@
+{
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+        "graphData": {
+            "nodes": [
+                {
+                    "id": "start-node",
+                    "type": "start",
+                    "x": 159,
+                    "y": 341,
+                    "properties": {
+                        "width": 80,
+                        "height": 80
+                    },
+                    "text": {
+                        "x": 159,
+                        "y": 341,
+                        "value": "开始"
+                    }
+                },
+                {
+                    "id": "node_1773301404948",
+                    "type": "task",
+                    "x": 314,
+                    "y": 341,
+                    "properties": {
+                        "nodeType": "event_reception",
+                        "width": 120,
+                        "height": 60
+                    },
+                    "text": {
+                        "x": 314,
+                        "y": 341,
+                        "value": "事件接收与确认"
+                    }
+                },
+                {
+                    "id": "node_1773301419581",
+                    "type": "task",
+                    "x": 499,
+                    "y": 341,
+                    "properties": {
+                        "nodeType": "approval",
+                        "approver": 104,
+                        "department": 200,
+                        "timeoutEnabled": false,
+                        "timeoutHours": 0,
+                        "timeoutMinutes": 0,
+                        "timeoutSeconds": 0,
+                        "timeoutMillis": "",
+                        "width": 120,
+                        "height": 60
+                    },
+                    "text": {
+                        "x": 499,
+                        "y": 341,
+                        "value": "人工研判/审批"
+                    }
+                },
+                {
+                    "id": "node_1773301427732",
+                    "type": "task",
+                    "x": 991,
+                    "y": 341,
+                    "properties": {
+                        "nodeType": "screen_display",
+                        "width": 120,
+                        "height": 60
+                    },
+                    "text": {
+                        "x": 991,
+                        "y": 341,
+                        "value": "调度中心大屏"
+                    }
+                },
+                {
+                    "id": "node_1773301434036",
+                    "type": "task",
+                    "x": 624,
+                    "y": 510,
+                    "properties": {
+                        "nodeType": "duty_standby",
+                        "width": 120,
+                        "height": 60
+                    },
+                    "text": {
+                        "x": 624,
+                        "y": 510,
+                        "value": "保持值班状态"
+                    }
+                },
+                {
+                    "id": "node_1773301459315",
+                    "type": "task",
+                    "x": 1183,
+                    "y": 341,
+                    "properties": {
+                        "nodeType": "task_disposal",
+                        "width": 120,
+                        "height": 60
+                    },
+                    "text": {
+                        "x": 1183,
+                        "y": 341,
+                        "value": "任务处置"
+                    }
+                },
+                {
+                    "id": "node_1773301492932",
+                    "type": "task",
+                    "x": 746,
+                    "y": 341,
+                    "properties": {
+                        "nodeType": "approval",
+                        "approver": 103,
+                        "department": 200,
+                        "timeoutEnabled": "",
+                        "timeoutHours": "",
+                        "timeoutMinutes": "",
+                        "timeoutSeconds": "",
+                        "timeoutMillis": "",
+                        "width": 120,
+                        "height": 60
+                    },
+                    "text": {
+                        "x": 746,
+                        "y": 341,
+                        "value": "人工研判/审批"
+                    }
+                },
+                {
+                    "id": "node_1773301564083",
+                    "type": "task",
+                    "x": 1372,
+                    "y": 341,
+                    "properties": {
+                        "nodeType": "info_publish",
+                        "targetDepts": [
+                            1,
+                            4
+                        ],
+                        "width": 120,
+                        "height": 60
+                    },
+                    "text": {
+                        "x": 1372,
+                        "y": 341,
+                        "value": "信息发布"
+                    }
+                },
+                {
+                    "id": "node_1773301588563",
+                    "type": "task",
+                    "x": 1183,
+                    "y": 498,
+                    "properties": {
+                        "nodeType": "report_generation",
+                        "width": 120,
+                        "height": 60
+                    },
+                    "text": {
+                        "x": 1183,
+                        "y": 498,
+                        "value": "生成报告"
+                    }
+                }
+            ],
+            "edges": [
+                {
+                    "id": "81899f6a-a628-48c1-a8d5-92d40167696a",
+                    "type": "polyline",
+                    "properties": {},
+                    "sourceNodeId": "start-node",
+                    "targetNodeId": "node_1773301404948",
+                    "sourceAnchorId": "start-node_1",
+                    "targetAnchorId": "node_1773301404948_3",
+                    "startPoint": {
+                        "x": 129,
+                        "y": 341
+                    },
+                    "endPoint": {
+                        "x": 254,
+                        "y": 341
+                    },
+                    "pointsList": [
+                        {
+                            "x": 129,
+                            "y": 341
+                        },
+                        {
+                            "x": 254,
+                            "y": 341
+                        }
+                    ]
+                },
+                {
+                    "id": "c2cd5ae3-be50-46fc-a517-52be02584820",
+                    "type": "polyline",
+                    "properties": {},
+                    "sourceNodeId": "node_1773301404948",
+                    "targetNodeId": "node_1773301419581",
+                    "sourceAnchorId": "node_1773301404948_1",
+                    "targetAnchorId": "node_1773301419581_3",
+                    "startPoint": {
+                        "x": 374,
+                        "y": 340
+                    },
+                    "endPoint": {
+                        "x": 439,
+                        "y": 340
+                    },
+                    "pointsList": [
+                        {
+                            "x": 374,
+                            "y": 340
+                        },
+                        {
+                            "x": 439,
+                            "y": 340
+                        }
+                    ]
+                },
+                {
+                    "id": "d5283e84-fdfc-44af-9cc4-b5771f5c63aa",
+                    "type": "polyline",
+                    "properties": {
+                        "condition": "reject"
+                    },
+                    "sourceNodeId": "node_1773301419581",
+                    "targetNodeId": "node_1773301434036",
+                    "sourceAnchorId": "node_1773301419581_1",
+                    "targetAnchorId": "node_1773301434036_3",
+                    "startPoint": {
+                        "x": 511,
+                        "y": 371
+                    },
+                    "endPoint": {
+                        "x": 564,
+                        "y": 510
+                    },
+                    "text": {
+                        "x": 511,
+                        "y": 405.75,
+                        "value": "不通过"
+                    },
+                    "pointsList": [
+                        {
+                            "x": 511,
+                            "y": 371
+                        },
+                        {
+                            "x": 511,
+                            "y": 510
+                        },
+                        {
+                            "x": 564,
+                            "y": 510
+                        }
+                    ]
+                },
+                {
+                    "id": "04277f5f-3d05-4287-b6e8-080ce2786f78",
+                    "type": "polyline",
+                    "properties": {},
+                    "sourceNodeId": "node_1773301427732",
+                    "targetNodeId": "node_1773301459315",
+                    "sourceAnchorId": "node_1773301427732_1",
+                    "targetAnchorId": "node_1773301459315_3",
+                    "startPoint": {
+                        "x": 1051,
+                        "y": 341
+                    },
+                    "endPoint": {
+                        "x": 1123,
+                        "y": 341
+                    },
+                    "pointsList": [
+                        {
+                            "x": 1051,
+                            "y": 341
+                        },
+                        {
+                            "x": 1123,
+                            "y": 341
+                        }
+                    ]
+                },
+                {
+                    "id": "713e6098-17b5-4001-b54c-1c6b4838f295",
+                    "type": "polyline",
+                    "properties": {
+                        "condition": "reject"
+                    },
+                    "sourceNodeId": "node_1773301492932",
+                    "targetNodeId": "node_1773301434036",
+                    "sourceAnchorId": "node_1773301492932_2",
+                    "targetAnchorId": "node_1773301434036_1",
+                    "startPoint": {
+                        "x": 746,
+                        "y": 371
+                    },
+                    "endPoint": {
+                        "x": 684,
+                        "y": 510
+                    },
+                    "text": {
+                        "x": 746,
+                        "y": 405.75,
+                        "value": "不通过"
+                    },
+                    "pointsList": [
+                        {
+                            "x": 746,
+                            "y": 371
+                        },
+                        {
+                            "x": 746,
+                            "y": 510
+                        },
+                        {
+                            "x": 684,
+                            "y": 510
+                        }
+                    ]
+                },
+                {
+                    "id": "8af15112-c31b-4f40-966b-c944fe75ed3e",
+                    "type": "polyline",
+                    "properties": {},
+                    "sourceNodeId": "node_1773301459315",
+                    "targetNodeId": "node_1773301564083",
+                    "sourceAnchorId": "node_1773301459315_1",
+                    "targetAnchorId": "node_1773301564083_3",
+                    "startPoint": {
+                        "x": 1243,
+                        "y": 341
+                    },
+                    "endPoint": {
+                        "x": 1312,
+                        "y": 341
+                    },
+                    "pointsList": [
+                        {
+                            "x": 1243,
+                            "y": 341
+                        },
+                        {
+                            "x": 1312,
+                            "y": 341
+                        }
+                    ]
+                },
+                {
+                    "id": "2a4eee1c-69fa-4819-98b9-20f6bc66d3c4",
+                    "type": "polyline",
+                    "properties": {
+                        "condition": "pass"
+                    },
+                    "sourceNodeId": "node_1773301492932",
+                    "targetNodeId": "node_1773301427732",
+                    "sourceAnchorId": "node_1773301492932_1",
+                    "targetAnchorId": "node_1773301427732_3",
+                    "startPoint": {
+                        "x": 806,
+                        "y": 341
+                    },
+                    "endPoint": {
+                        "x": 931,
+                        "y": 341
+                    },
+                    "text": {
+                        "x": 868.5,
+                        "y": 341,
+                        "value": "通过"
+                    },
+                    "pointsList": [
+                        {
+                            "x": 806,
+                            "y": 341
+                        },
+                        {
+                            "x": 931,
+                            "y": 341
+                        }
+                    ]
+                },
+                {
+                    "id": "d6b9a0c8-48b5-4f5e-b67e-e4b9d8e17b62",
+                    "type": "polyline",
+                    "properties": {},
+                    "sourceNodeId": "node_1773301564083",
+                    "targetNodeId": "node_1773301588563",
+                    "sourceAnchorId": "node_1773301564083_2",
+                    "targetAnchorId": "node_1773301588563_1",
+                    "startPoint": {
+                        "x": 1372,
+                        "y": 371
+                    },
+                    "endPoint": {
+                        "x": 1243,
+                        "y": 498
+                    },
+                    "pointsList": [
+                        {
+                            "x": 1372,
+                            "y": 371
+                        },
+                        {
+                            "x": 1372,
+                            "y": 498
+                        },
+                        {
+                            "x": 1243,
+                            "y": 498
+                        }
+                    ]
+                },
+                {
+                    "id": "601a1d10-208c-430f-99b6-2498d6219162",
+                    "type": "polyline",
+                    "properties": {
+                        "condition": "pass"
+                    },
+                    "sourceNodeId": "node_1773301419581",
+                    "targetNodeId": "node_1773301492932",
+                    "sourceAnchorId": "node_1773301419581_1",
+                    "targetAnchorId": "node_1773301492932_3",
+                    "startPoint": {
+                        "x": 559,
+                        "y": 341
+                    },
+                    "endPoint": {
+                        "x": 686,
+                        "y": 341
+                    },
+                    "text": {
+                        "x": 622.5,
+                        "y": 341,
+                        "value": "通过"
+                    },
+                    "pointsList": [
+                        {
+                            "x": 559,
+                            "y": 341
+                        },
+                        {
+                            "x": 686,
+                            "y": 341
+                        }
+                    ]
+                }
+            ]
+        },
+        "nodeStatus": {
+            "node_1773301419581": "completed",
+            "node_1773301492932": "completed",
+            "node_1773301427732": "completed",
+            "node_1773301459315": "active",
+            "node_1773301404948": "completed"
+        }
+    }
+}
